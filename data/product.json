@@ -665,5 +665,71 @@
                 "alt": "쇼핑백-003 이미지"
             }
         ]
+    },
+    {
+        "id": "maryjane-001",
+        "category": "shoes",
+        "subcategory": "maryjane",
+        "name": "메리제인슈즈-001",
+        "price": 24180000,
+        "description": "2026 가을 겨울 컬렉션 슈즈는 파스텔 색조와 생동감 넘치는 컬러 조합, 그래픽적인 라인, 그리고 스퀘어 토 힐로 하우스의 상징적인 투톤을 구현합니다.",
+        "images": [
+            {
+                "src": "./images/fashion/maryjane-001(1).webp",
+                "alt": "메리제인슈즈-001 이미지"
+            },
+            {
+                "src": "./images/fashion/maryjane-001(2).webp",
+                "alt": "메리제인슈즈-001 이미지"
+            },
+            {
+                "src": "./images/fashion/maryjane-001(3).webp",
+                "alt": "메리제인슈즈-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "maryjane-002",
+        "category": "shoes",
+        "subcategory": "maryjane",
+        "name": "메리제인슈즈-002",
+        "price": 24180000,
+        "description": "2026 가을 겨울 컬렉션 슈즈는 파스텔 색조와 생동감 넘치는 컬러 조합, 그래픽적인 라인, 그리고 스퀘어 토 힐로 하우스의 상징적인 투톤을 구현합니다.",
+        "images": [
+            {
+                "src": "./images/fashion/maryjane-002(1).webp",
+                "alt": "메리제인슈즈-002 이미지"
+            },
+            {
+                "src": "./images/fashion/maryjane-002(2).webp",
+                "alt": "메리제인슈즈-002 이미지"
+            },
+            {
+                "src": "./images/fashion/maryjane-002(3).webp",
+                "alt": "메리제인슈즈-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "maryjane-003",
+        "category": "shoes",
+        "subcategory": "maryjane",
+        "name": "메리제인슈즈-003",
+        "price": 2591000,
+        "description": "2026 가을 겨울 컬렉션 슈즈는 파스텔 색조와 생동감 넘치는 컬러 조합, 그래픽적인 라인, 그리고 스퀘어 토 힐로 하우스의 상징적인 투톤을 구현합니다.",
+        "images": [
+            {
+                "src": "./images/fashion/maryjane-003(1).webp",
+                "alt": "메리제인슈즈-003 이미지"
+            },
+            {
+                "src": "./images/fashion/maryjane-003(2).webp",
+                "alt": "메리제인슈즈-003 이미지"
+            },
+            {
+                "src": "./images/fashion/maryjane-003(3).webp",
+                "alt": "메리제인슈즈-003 이미지"
+            }
+        ]
     }
 ]
