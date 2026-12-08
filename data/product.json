@@ -819,5 +819,125 @@
                 "alt": "슬링백-001 이미지"
             }
         ]
+    },
+    {
+        "id": "pumps-001",
+        "category": "shoes",
+        "subcategory": "pumps",
+        "name": "펌프스-001",
+        "price": 4875000,
+        "description": "라인스톤을 전체적으로 세팅해 하우스의 상징적인 슬링백을 새롭게 풀어낸 투톤 펌프스.",
+        "images": [
+            {
+                "src": "./images/fashion/pumps-001(1).webp",
+                "alt": "펌프스-001 이미지"
+            },
+            {
+                "src": "./images/fashion/pumps-001(2).webp",
+                "alt": "펌프스-001 이미지"
+            },
+            {
+                "src": "./images/fashion/pumps-001(3).webp",
+                "alt": "펌프스-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "pumps-002",
+        "category": "shoes",
+        "subcategory": "pumps",
+        "name": "펌프스-002",
+        "price": 4875000,
+        "description": "라인스톤을 전체적으로 세팅해 하우스의 상징적인 슬링백을 새롭게 풀어낸 투톤 펌프스.",
+        "images": [
+            {
+                "src": "./images/fashion/pumps-002(1).webp",
+                "alt": "펌프스-002 이미지"
+            },
+            {
+                "src": "./images/fashion/pumps-002(2).webp",
+                "alt": "펌프스-002 이미지"
+            },
+            {
+                "src": "./images/fashion/pumps-002(3).webp",
+                "alt": "펌프스-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "pumps-003",
+        "category": "shoes",
+        "subcategory": "pumps",
+        "name": "펌프스-003",
+        "price": 4875000,
+        "description": "라인스톤을 전체적으로 세팅해 하우스의 상징적인 슬링백을 새롭게 풀어낸 투톤 펌프스.",
+        "images": [
+            {
+                "src": "./images/fashion/pumps-003(1).webp",
+                "alt": "펌프스-003 이미지"
+            },
+            {
+                "src": "./images/fashion/pumps-003(2).webp",
+                "alt": "펌프스-003 이미지"
+            },
+            {
+                "src": "./images/fashion/pumps-003(3).webp",
+                "alt": "펌프스-003 이미지"
+            }
+        ]
+    },
+    {
+        "id": "ring-001",
+        "category": "jewelry",
+        "subcategory": "ring",
+        "name": "링-001",
+        "description": "18K 화이트 골드와 블랙 세라믹으로 이루어진 링, 스몰 모델",
+        "price": 3910000,
+        "images": [
+            {
+                "src": "./images/jewelry/ring-001(1).webp",
+                "alt": "링-001 이미지"
+            },
+            {
+                "src": "./images/jewelry/ring-001(2).webp",
+                "alt": "링-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "ring-002",
+        "category": "jewelry",
+        "subcategory": "ring",
+        "name": "링-002",
+        "description": "18K 화이트 골드와 화이트 세라믹으로 이루어진 링, 스몰 모델",
+        "price": 3910000,
+        "images": [
+            {
+                "src": "./images/jewelry/ring-002(1).webp",
+                "alt": "링-002 이미지"
+            },
+            {
+                "src": "./images/jewelry/ring-002(2).webp",
+                "alt": "링-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "ring-003",
+        "category": "jewelry",
+        "subcategory": "ring",
+        "name": "링-003",
+        "description": "18K 화이트 골드와 다이아몬드, 블랙 세라믹으로 이루어진 링, 미디엄 모델",
+        "price": 10400000,
+        "images": [
+            {
+                "src": "./images/jewelry/ring-003(1).webp",
+                "alt": "링-003 이미지"
+            },
+            {
+                "src": "./images/jewelry/ring-003(2).webp",
+                "alt": "링-003 이미지"
+            }
+        ]
     }
 ]
