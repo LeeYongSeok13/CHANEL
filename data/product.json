@@ -939,5 +939,137 @@
                 "alt": "링-003 이미지"
             }
         ]
+    },
+    {
+        "id": "necklace-001",
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "name": "목걸이-001",
+        "description": "18K 화이트 골드와 다이아몬드, 화이트 세라믹으로 이루어진 네크리스",
+        "price": 11270000,
+        "images": [
+            {
+                "src": "./images/jewelry/necklace-001(1).webp",
+                "alt": "목걸이-001 이미지"
+            },
+            {
+                "src": "./images/jewelry/necklace-001(2).webp",
+                "alt": "목걸이-001 이미지"
+            },
+            {
+                "src": "./images/jewelry/necklace-001(3).webp",
+                "alt": "목걸이-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "necklace-002",
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "name": "목걸이-002",
+        "description": "18K 화이트 골드와 다이아몬드, 블랙 세라믹으로 이루어진 네크리스",
+        "price": 11270000,
+        "images": [
+            {
+                "src": "./images/jewelry/necklace-002(1).webp",
+                "alt": "목걸이-002 이미지"
+            },
+            {
+                "src": "./images/jewelry/necklace-002(2).webp",
+                "alt": "목걸이-002 이미지"
+            },
+            {
+                "src": "./images/jewelry/necklace-002(3).webp",
+                "alt": "목걸이-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "necklace-003",
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "name": "목걸이-003",
+        "description": "18K 화이트 골드와 화이트 세라믹으로 이루어진 네크리스",
+        "price": 7620000,
+        "images": [
+            {
+                "src": "./images/jewelry/necklace-003(1).webp",
+                "alt": "목걸이-003 이미지"
+            },
+            {
+                "src": "./images/jewelry/necklace-003(2).webp",
+                "alt": "목걸이-003 이미지"
+            },
+            {
+                "src": "./images/jewelry/necklace-003(3).webp",
+                "alt": "목걸이-003 이미지"
+            }
+        ]
+    },
+    {
+        "id": "bracelet-001",
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "name": "팔찌-001",
+        "description": "18K 베이지 골드로 이루어진 퀼팅 모티프 브레이슬릿",
+        "price": 15700000,
+        "images": [
+            {
+                "src": "./images/jewelry/bracelet-001(1).webp",
+                "alt": "팔찌-001 이미지"
+            },
+            {
+                "src": "./images/jewelry/bracelet-001(2).webp",
+                "alt": "팔찌-001 이미지"
+            },
+            {
+                "src": "./images/jewelry/bracelet-001(3).webp",
+                "alt": "팔찌-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "bracelet-002",
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "name": "팔찌-002",
+        "description": "18K 베이지 골드로 이루어진 퀼팅 모티프 브레이슬릿, 미니 모델",
+        "price": 9350000,
+        "images": [
+            {
+                "src": "./images/jewelry/bracelet-002(1).webp",
+                "alt": "팔찌-002 이미지"
+            },
+            {
+                "src": "./images/jewelry/bracelet-002(2).webp",
+                "alt": "팔찌-002 이미지"
+            },
+            {
+                "src": "./images/jewelry/bracelet-002(3).webp",
+                "alt": "팔찌-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "bracelet-003",
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "name": "팔찌-003",
+        "description": "18K 베이지 골드와 다이아몬드로 이루어진 퀼팅 모티프 브레이슬릿, 미니 모델",
+        "price": 18700000,
+        "images": [
+            {
+                "src": "./images/jewelry/bracelet-003(1).webp",
+                "alt": "팔찌-003 이미지"
+            },
+            {
+                "src": "./images/jewelry/bracelet-003(2).webp",
+                "alt": "팔찌-003 이미지"
+            },
+            {
+                "src": "./images/jewelry/bracelet-003(3).webp",
+                "alt": "팔찌-003 이미지"
+            }
+        ]
     }
 ]
