@@ -1,0 +1,8 @@
+.products_page .container { padding: 32px clamp(16px, 4vw, 64px) 64px; }
+.products_header { margin: 32px 0; }
+.products_toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.products_toolbar p { margin-right: auto; }
+.product_grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); gap: 32px 20px; }
+.product_grid img, .product_image_placeholder { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.product_image_placeholder { display: grid; place-items: center; background: #f6f6f6; }
+.product_grid h2 { margin: 12px 0 6px; font-size: 1rem; }

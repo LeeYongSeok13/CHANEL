@@ -895,11 +895,11 @@
         "price": 3910000,
         "images": [
             {
-                "src": "./images/jewelry/ring-001(1).webp",
+                "src": "./images/jewerly/ring-001(1).webp",
                 "alt": "링-001 이미지"
             },
             {
-                "src": "./images/jewelry/ring-001(2).webp",
+                "src": "./images/jewerly/ring-001(2).webp",
                 "alt": "링-001 이미지"
             }
         ]
@@ -913,11 +913,11 @@
         "price": 3910000,
         "images": [
             {
-                "src": "./images/jewelry/ring-002(1).webp",
+                "src": "./images/jewerly/ring-002(1).webp",
                 "alt": "링-002 이미지"
             },
             {
-                "src": "./images/jewelry/ring-002(2).webp",
+                "src": "./images/jewerly/ring-002(2).webp",
                 "alt": "링-002 이미지"
             }
         ]
@@ -931,11 +931,11 @@
         "price": 10400000,
         "images": [
             {
-                "src": "./images/jewelry/ring-003(1).webp",
+                "src": "./images/jewerly/ring-003(1).webp",
                 "alt": "링-003 이미지"
             },
             {
-                "src": "./images/jewelry/ring-003(2).webp",
+                "src": "./images/jewerly/ring-003(2).webp",
                 "alt": "링-003 이미지"
             }
         ]
@@ -944,21 +944,21 @@
         "id": "necklace-001",
         "category": "jewelry",
         "subcategory": "necklace",
-        "name": "목걸이-001",
+        "name": "네크리스-001",
         "description": "18K 화이트 골드와 다이아몬드, 화이트 세라믹으로 이루어진 네크리스",
         "price": 11270000,
         "images": [
             {
-                "src": "./images/jewelry/necklace-001(1).webp",
-                "alt": "목걸이-001 이미지"
+                "src": "./images/jewerly/necklace-001(1).webp",
+                "alt": "네크리스-001 이미지"
             },
             {
-                "src": "./images/jewelry/necklace-001(2).webp",
-                "alt": "목걸이-001 이미지"
+                "src": "./images/jewerly/necklace-001(2).webp",
+                "alt": "네크리스-001 이미지"
             },
             {
-                "src": "./images/jewelry/necklace-001(3).webp",
-                "alt": "목걸이-001 이미지"
+                "src": "./images/jewerly/necklace-001(3).webp",
+                "alt": "네크리스-001 이미지"
             }
         ]
     },
@@ -966,21 +966,21 @@
         "id": "necklace-002",
         "category": "jewelry",
         "subcategory": "necklace",
-        "name": "목걸이-002",
+        "name": "네크리스-002",
         "description": "18K 화이트 골드와 다이아몬드, 블랙 세라믹으로 이루어진 네크리스",
         "price": 11270000,
         "images": [
             {
-                "src": "./images/jewelry/necklace-002(1).webp",
-                "alt": "목걸이-002 이미지"
+                "src": "./images/jewerly/necklace-002(1).webp",
+                "alt": "네크리스-002 이미지"
             },
             {
-                "src": "./images/jewelry/necklace-002(2).webp",
-                "alt": "목걸이-002 이미지"
+                "src": "./images/jewerly/necklace-002(2).webp",
+                "alt": "네크리스-002 이미지"
             },
             {
-                "src": "./images/jewelry/necklace-002(3).webp",
-                "alt": "목걸이-002 이미지"
+                "src": "./images/jewerly/necklace-002(3).webp",
+                "alt": "네크리스-002 이미지"
             }
         ]
     },
@@ -988,21 +988,21 @@
         "id": "necklace-003",
         "category": "jewelry",
         "subcategory": "necklace",
-        "name": "목걸이-003",
+        "name": "네크리스-003",
         "description": "18K 화이트 골드와 화이트 세라믹으로 이루어진 네크리스",
         "price": 7620000,
         "images": [
             {
-                "src": "./images/jewelry/necklace-003(1).webp",
-                "alt": "목걸이-003 이미지"
+                "src": "./images/jewerly/necklace-003(1).webp",
+                "alt": "네크리스-003 이미지"
             },
             {
-                "src": "./images/jewelry/necklace-003(2).webp",
-                "alt": "목걸이-003 이미지"
+                "src": "./images/jewerly/necklace-003(2).webp",
+                "alt": "네크리스-003 이미지"
             },
             {
-                "src": "./images/jewelry/necklace-003(3).webp",
-                "alt": "목걸이-003 이미지"
+                "src": "./images/jewerly/necklace-003(3).webp",
+                "alt": "네크리스-003 이미지"
             }
         ]
     },
@@ -1010,21 +1010,21 @@
         "id": "bracelet-001",
         "category": "jewelry",
         "subcategory": "bracelet",
-        "name": "팔찌-001",
+        "name": "브레이슬릿-001",
         "description": "18K 베이지 골드로 이루어진 퀼팅 모티프 브레이슬릿",
         "price": 15700000,
         "images": [
             {
-                "src": "./images/jewelry/bracelet-001(1).webp",
-                "alt": "팔찌-001 이미지"
+                "src": "./images/jewerly/bracelet-001(1).webp",
+                "alt": "브레이슬릿-001 이미지"
             },
             {
-                "src": "./images/jewelry/bracelet-001(2).webp",
-                "alt": "팔찌-001 이미지"
+                "src": "./images/jewerly/bracelet-001(2).webp",
+                "alt": "브레이슬릿-001 이미지"
             },
             {
-                "src": "./images/jewelry/bracelet-001(3).webp",
-                "alt": "팔찌-001 이미지"
+                "src": "./images/jewerly/bracelet-001(3).webp",
+                "alt": "브레이슬릿-001 이미지"
             }
         ]
     },
@@ -1032,21 +1032,21 @@
         "id": "bracelet-002",
         "category": "jewelry",
         "subcategory": "bracelet",
-        "name": "팔찌-002",
+        "name": "브레이슬릿-002",
         "description": "18K 베이지 골드로 이루어진 퀼팅 모티프 브레이슬릿, 미니 모델",
         "price": 9350000,
         "images": [
             {
-                "src": "./images/jewelry/bracelet-002(1).webp",
-                "alt": "팔찌-002 이미지"
+                "src": "./images/jewerly/bracelet-002(1).webp",
+                "alt": "브레이슬릿-002 이미지"
             },
             {
-                "src": "./images/jewelry/bracelet-002(2).webp",
-                "alt": "팔찌-002 이미지"
+                "src": "./images/jewerly/bracelet-002(2).webp",
+                "alt": "브레이슬릿-002 이미지"
             },
             {
-                "src": "./images/jewelry/bracelet-002(3).webp",
-                "alt": "팔찌-002 이미지"
+                "src": "./images/jewerly/bracelet-002(3).webp",
+                "alt": "브레이슬릿-002 이미지"
             }
         ]
     },
@@ -1054,87 +1054,87 @@
         "id": "bracelet-003",
         "category": "jewelry",
         "subcategory": "bracelet",
-        "name": "팔찌-003",
+        "name": "브레이슬릿-003",
         "description": "18K 베이지 골드와 다이아몬드로 이루어진 퀼팅 모티프 브레이슬릿, 미니 모델",
         "price": 18700000,
         "images": [
             {
-                "src": "./images/jewelry/bracelet-003(1).webp",
-                "alt": "팔찌-003 이미지"
+                "src": "./images/jewerly/bracelet-003(1).webp",
+                "alt": "브레이슬릿-003 이미지"
             },
             {
-                "src": "./images/jewelry/bracelet-003(2).webp",
-                "alt": "팔찌-003 이미지"
+                "src": "./images/jewerly/bracelet-003(2).webp",
+                "alt": "브레이슬릿-003 이미지"
             },
             {
-                "src": "./images/jewelry/bracelet-003(3).webp",
-                "alt": "팔찌-003 이미지"
+                "src": "./images/jewerly/bracelet-003(3).webp",
+                "alt": "브레이슬릿-003 이미지"
             }
         ]
     },
     {
-        "id": "watch-001",
+        "id": "j12-001",
         "category": "watch",
-        "subcategory": "J12",
-        "name": "시계-001",
+        "subcategory": "j12",
+        "name": "J12-001",
         "description": "견고한 블랙 세라믹과 스틸",
         "price": 13600000,
         "images": [
             {
                 "src": "./images/watch/J12-001(1).webp",
-                "alt": "시계-001 이미지"
+                "alt": "J12-001 이미지"
             },
             {
                 "src": "./images/watch/J12-001(2).webp",
-                "alt": "시계-001 이미지"
+                "alt": "J12-001 이미지"
             },
             {
                 "src": "./images/watch/J12-001(3).webp",
-                "alt": "시계-001 이미지"
+                "alt": "J12-001 이미지"
             }
         ]
     },
     {
-        "id": "watch-002",
+        "id": "j12-002",
         "category": "watch",
-        "subcategory": "J12",
-        "name": "시계-002",
+        "subcategory": "j12",
+        "name": "J12-002",
         "description": "견고한 매트 블루 세라믹과 스틸",
         "price": 13600000,
         "images": [
             {
                 "src": "./images/watch/J12-002(1).webp",
-                "alt": "시계-002 이미지"
+                "alt": "J12-002 이미지"
             },
             {
                 "src": "./images/watch/J12-002(2).webp",
-                "alt": "시계-002 이미지"
+                "alt": "J12-002 이미지"
             },
             {
                 "src": "./images/watch/J12-002(3).webp",
-                "alt": "시계-002 이미지"
+                "alt": "J12-002 이미지"
             }
         ]
     },
     {
-        "id": "watch-003",
+        "id": "j12-003",
         "category": "watch",
-        "subcategory": "J12",
-        "name": "시계-003",
+        "subcategory": "j12",
+        "name": "J12-003",
         "description": "견고한 매트 블랙 세라믹과 스틸",
         "price": 22000000,
         "images": [
             {
                 "src": "./images/watch/J12-003(1).webp",
-                "alt": "시계-003 이미지"
+                "alt": "J12-003 이미지"
             },
             {
                 "src": "./images/watch/J12-003(2).webp",
-                "alt": "시계-003 이미지"
+                "alt": "J12-003 이미지"
             },
             {
                 "src": "./images/watch/J12-003(3).webp",
-                "alt": "시계-003 이미지"
+                "alt": "J12-003 이미지"
             }
         ]
     },
@@ -1142,21 +1142,21 @@
         "id": "premiere-001",
         "category": "watch",
         "subcategory": "premiere",
-        "name": "시계-001",
+        "name": "프리미에르-001",
         "description": "옐로우 골드와 티타늄, 벨벳이 장식된 블랙 러버 스트랩, 블랙 래커 다이얼",
         "price": 9360000,
         "images": [
             {
                 "src": "./images/watch/premiere-001(1).webp",
-                "alt": "시계-001 이미지"
+                "alt": "프리미에르-001 이미지"
             },
             {
                 "src": "./images/watch/premiere-001(2).webp",
-                "alt": "시계-001 이미지"
+                "alt": "프리미에르-001 이미지"
             },
             {
                 "src": "./images/watch/premiere-001(3).webp",
-                "alt": "시계-001 이미지"
+                "alt": "프리미에르-001 이미지"
             }
         ]
     },
@@ -1164,21 +1164,21 @@
         "id": "premiere-002",
         "category": "watch",
         "subcategory": "premiere",
-        "name": "시계-002",
+        "name": "프리미에르-002",
         "description": "옐로우 골드(0.1 마이크로미터)를 코팅한 스틸, 블랙 가죽, 블랙 래커 다이얼",
         "price": 11340000,
         "images": [
             {
                 "src": "./images/watch/premiere-002(1).webp",
-                "alt": "시계-002 이미지"
+                "alt": "프리미에르-002 이미지"
             },
             {
                 "src": "./images/watch/premiere-002(2).webp",
-                "alt": "시계-002 이미지"
+                "alt": "프리미에르-002 이미지"
             },
             {
                 "src": "./images/watch/premiere-002(3).webp",
-                "alt": "시계-002 이미지"
+                "alt": "프리미에르-002 이미지"
             }
         ]
     },
@@ -1186,21 +1186,21 @@
         "id": "premiere-003",
         "category": "watch",
         "subcategory": "premiere",
-        "name": "시계-003",
+        "name": "프리미에르-003",
         "description": "스틸, 블랙 가죽, 블랙 래커 다이얼",
         "price": 11500000,
         "images": [
             {
                 "src": "./images/watch/premiere-003(1).webp",
-                "alt": "시계-003 이미지"
+                "alt": "프리미에르-003 이미지"
             },
             {
                 "src": "./images/watch/premiere-003(2).webp",
-                "alt": "시계-003 이미지"
+                "alt": "프리미에르-003 이미지"
             },
             {
                 "src": "./images/watch/premiere-003(3).webp",
-                "alt": "시계-003 이미지"
+                "alt": "프리미에르-003 이미지"
             }
         ]
     },
@@ -1208,17 +1208,97 @@
         "id": "boyfriend-001",
         "category": "watch",
         "subcategory": "boyfriend",
-        "name": "시계-001",
+        "name": "보이프렌드-001",
         "description": "스몰 모델, 스틸 및 다이아몬드, 퀼팅 패턴 카프스킨 스트랩, 추가 스트랩 포함",
         "price": 14000000,
         "images": [
             {
                 "src": "./images/watch/boyfriend-001(1).webp",
-                "alt": "시계-001 이미지"
+                "alt": "보이프렌드-001 이미지"
             },
             {
                 "src": "./images/watch/boyfriend-001(2).webp",
-                "alt": "시계-001 이미지"
+                "alt": "보이프렌드-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "boyfriend-002",
+        "category": "watch",
+        "subcategory": "boyfriend",
+        "name": "보이프렌드-002",
+        "description": "스몰 모델, 베이지 골드, 퀼팅 패턴 카프스킨 스트랩, 추가 스트랩 포함",
+        "price": 22000000,
+        "images": [
+            {
+                "src": "./images/watch/boyfriend-002(1).webp",
+                "alt": "보이프렌드-002 이미지"
+            },
+            {
+                "src": "./images/watch/boyfriend-002(2).webp",
+                "alt": "보이프렌드-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "boyfriend-003",
+        "category": "watch",
+        "subcategory": "boyfriend",
+        "name": "보이프렌드-003",
+        "description": "스몰 모델, 스틸, 퀼팅 패턴 카프스킨 스트랩, 추가 스트랩 포함",
+        "price": 7830000,
+        "images": [
+            {
+                "src": "./images/watch/boyfriend-003(1).webp",
+                "alt": "보이프렌드-003 이미지"
+            },
+            {
+                "src": "./images/watch/boyfriend-003(2).webp",
+                "alt": "보이프렌드-003 이미지"
+            }
+        ]
+    },
+    {
+        "id": "codecoco-001",
+        "category": "watch",
+        "subcategory": "codecoco",
+        "name": "코드코코-001",
+        "description": "견고한 매트 블랙 세라믹, 블랙 코팅 스틸, 다이아몬드",
+        "price": 20800000,
+        "images": [
+            {
+                "src": "./images/watch/codecoco-001(1).webp",
+                "alt": "코드코코-001 이미지"
+            },
+            {
+                "src": "./images/watch/codecoco-001(2).webp",
+                "alt": "코드코코-001 이미지"
+            },
+            {
+                "src": "./images/watch/codecoco-001(3).webp",
+                "alt": "코드코코-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "codecoco-002",
+        "category": "watch",
+        "subcategory": "codecoco",
+        "name": "코드코코-002",
+        "description": "견고한 화이트 세라믹, 블랙 코팅 스틸, 다이아몬드",
+        "price": 20800000,
+        "images": [
+            {
+                "src": "./images/watch/codecoco-002(1).webp",
+                "alt": "코드코코-002 이미지"
+            },
+            {
+                "src": "./images/watch/codecoco-002(2).webp",
+                "alt": "코드코코-002 이미지"
+            },
+            {
+                "src": "./images/watch/codecoco-002(3).webp",
+                "alt": "코드코코-002 이미지"
             }
         ]
     }
