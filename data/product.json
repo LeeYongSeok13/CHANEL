@@ -1854,5 +1854,89 @@
                 "alt": "립글로스-002 이미지"
             }
         ]
+    },
+    {
+        "id": "cleanser-001",
+        "category": "skincare",
+        "subcategory": "cleanser",
+        "name": "클렌저-001",
+        "description": "까멜리아 클렌징 크림-투-폼",
+        "price": 89000,
+        "images": [
+            {
+                "src": "./images/skincare/cleanser-001.webp",
+                "alt": "클렌저-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "cleanser-002",
+        "category": "skincare",
+        "subcategory": "cleanser",
+        "name": "클렌저-002",
+        "description": "프리미엄 젤-투-오일 클렌저",
+        "price": 174000,
+        "images": [
+            {
+                "src": "./images/skincare/cleanser-002.webp",
+                "alt": "클렌저-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "moisturizer-001",
+        "category": "skincare",
+        "subcategory": "moisturizer",
+        "name": "모이스처라이저-001",
+        "description": "수분 광채 토너",
+        "price": 88000,
+        "images": [
+            {
+                "src": "./images/skincare/moisturizer-001.webp",
+                "alt": "모이스처라이저-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "moisturizer-002",
+        "category": "skincare",
+        "subcategory": "moisturizer",
+        "name": "모이스처라이저-002",
+        "description": "탄력 토너",
+        "price": 127000,
+        "images": [
+            {
+                "src": "./images/skincare/moisturizer-002.webp",
+                "alt": "모이스처라이저-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "serum-001",
+        "category": "skincare",
+        "subcategory": "serum",
+        "name": "세럼-001",
+        "description": "매끄럽고 탄탄하며 어린 생기가 되살아난 눈가",
+        "price": 149000,
+        "images": [
+            {
+                "src": "./images/skincare/serum-001.webp",
+                "alt": "세럼-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "serum-002",
+        "category": "skincare",
+        "subcategory": "serum",
+        "name": "세럼-002",
+        "description": "프리미엄 아이 세럼: 활력 충전 & 광채 부여",
+        "price": 442000,
+        "images": [
+            {
+                "src": "./images/skincare/serum-002.webp",
+                "alt": "세럼-002 이미지"
+            }
+        ]
     }
 ]
