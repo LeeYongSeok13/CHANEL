@@ -1517,5 +1517,89 @@
                 "alt": "스퀘어(안경)-003 이미지"
             }
         ]
+    },
+    {
+        "id": "perfume_coco(female)-001",
+        "category": "perfume",
+        "subcategory": "coco",
+        "name": "코코(여성향수)-001",
+        "description": "코코는 가브리엘 샤넬의 개성과 바로크 스타일을 향한 열정을 표현합니다. 플로랄-스파이시 노트의 엠버리 향으로 탄생한 오 드 뚜왈렛은 고유한 매력과 신비로움을 그대로 간직한, 밝고 가벼운 향수입니다.",
+        "price": 238000,
+        "images": [
+            {
+                "src": "./images/perfume/perfume_coco(female)-001.webp",
+                "alt": "코코(여성향수)-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "perfume_coco(female)-002",
+        "category": "perfume",
+        "subcategory": "coco",
+        "name": "코코(여성향수)-002",
+        "description": "코코는 가브리엘 샤넬의 개성과 바로크 스타일을 향한 열정을 표현합니다. 대조적인 노트를 점차적으로 드러내는 풍부한 엠버리 향수입니다.",
+        "price": 286000,
+        "images": [
+            {
+                "src": "./images/perfume/perfume_coco(female)-002.webp",
+                "alt": "코코(여성향수)-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "perfume_chance(female)-001",
+        "category": "perfume",
+        "subcategory": "chance",
+        "name": "샹스(여성향수)-001",
+        "description": "강렬한 에너지와 생기를 채워 주는 반짝이는 플로랄 우디 향수. 우연히 마주치게 되는 매 순간 신선하고 생동감 넘치는 활기를 가득 채워줍니다.",
+        "price": 286000,
+        "images": [
+            {
+                "src": "./images/perfume/perfume_chance(female)-001.webp",
+                "alt": "샹스(여성향수)-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "perfume_chance(female)-002",
+        "category": "perfume",
+        "subcategory": "chance",
+        "name": "샹스(여성향수)-002",
+        "description": "눈부신 광채로 찬란하게 빛나는 샹스. 샹스 오 스플렌디드는 향기로운 바람처럼 우아하고 매혹적인 프루티 플로랄 향을 풍성하게 채워 줍니다.",
+        "price": 286000,
+        "images": [
+            {
+                "src": "./images/perfume/perfume_chance(female)-002.webp",
+                "alt": "샹스(여성향수)-002 이미지"
+            }
+        ]
+    },
+    {
+        "id": "perfume_bleu(male)-001",
+        "category": "perfume",
+        "subcategory": "bleu",
+        "name": "블루(남성향수)-001",
+        "description": "엑스트레 드 빠르펭처럼 조향한 블루 드 샤넬 렉스클루시프는 다채로운 노트가 정교하게 얽혀 매혹적인 향을 선사하는 강렬한 아로마틱 앰버 향수입니다.",
+        "price": 380000,
+        "images": [
+            {
+                "src": "./images/perfume/perfume_bleu(male)-001.webp",
+                "alt": "블루(남성향수)-001 이미지"
+            }
+        ]
+    },
+    {
+        "id": "perfume_bleu(male)-002",
+        "category": "perfume",
+        "subcategory": "bleu",
+        "name": "블루(남성향수)-002",
+        "description": "매력적인 잔향이 돋보이는 아로마틱 우디 향의 블루 드 샤넬은 남성적인 자유로움을 상징합니다.",
+        "price": 240000,
+        "images": [
+            {
+                "src": "./images/perfume/perfume_bleu(male)-002.webp",
+                "alt": "블루(남성향수)-002 이미지"
+            }
+        ]
     }
 ]
