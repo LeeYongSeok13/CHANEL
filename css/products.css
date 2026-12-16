@@ -1,0 +1,116 @@
+.products-page {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 48px clamp(16px, 4vw, 48px) 72px;
+    color: var(--color-text);
+}
+
+.products-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.products-toolbar h1 {
+    font-size: clamp(26px, 3vw, 40px);
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+}
+
+.products-sort {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.products-sort label {
+    color: var(--text-secondary);
+}
+
+.products-sort select {
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    font: inherit;
+    cursor: pointer;
+}
+
+.products-sort select:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px 16px;
+    list-style: none;
+}
+
+.product-card {
+    flex: 0 0 calc((100% - 48px) / 4);
+    min-width: 0;
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    padding: clamp(10px, 1.5vw, 22px);
+    background-color: var(--color-gray);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 14px;
+}
+
+.product-card h2 {
+    margin: 14px 0 4px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.product-card p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-variant-numeric: tablar-nums;
+}
+
+.product-link {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .products-page {
+        padding: 32px 16px 48px;
+    }
+
+    .products-toolbar {
+        margin-bottom: 20px;
+        padding-bottom: 16px;
+    }
+
+    .product-list {
+        gap: 24px 12px;
+    }
+
+    .product-card {
+        flex-basis: calc((100% - 12px) / 2);
+    }
+
+    .product-card h2 {
+        margin-top: 10px;
+        font-size: 15px;
+    }
+}
