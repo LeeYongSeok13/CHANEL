@@ -21,6 +21,7 @@
 }
 
 .products-toolbar h1 {
+    overflow-wrap: anywhere;
     font-size: clamp(26px, 3vw, 40px);
     font-weight: 500;
     letter-spacing: -0.045em;
@@ -116,6 +117,13 @@
     list-style: none;
 }
 
+.products-empty {
+    width: 100%;
+    padding: 48px 16px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
 .product-card {
     position: relative;
     flex: 0 0 calc((100% - 40px) / 3);
@@ -172,6 +180,15 @@
 
 .product-favorite {
     right: 60px;
+}
+
+.product-favorite[aria-pressed="true"] {
+    background: #eee4d9;
+    border-color: #796653;
+}
+
+.shop-feedback:not(:empty) {
+    margin-bottom: 16px;
 }
 
 .product-bag {

@@ -110,6 +110,7 @@ if (isDemoLoggedIn) {
 demoLoginButton.addEventListener("click", () => {
     isDemoLoggedIn = true;
     sessionStorage.setItem("isDemoLoggedIn", "true");
+    document.dispatchEvent(new Event("demo-session-change"));
 
     loginButton.setAttribute("aria-label", "데모 계정");
     loginButton.classList.add("is_logged_in");
@@ -120,6 +121,7 @@ demoLoginButton.addEventListener("click", () => {
 logoutButton.addEventListener("click", () => {
     isDemoLoggedIn = false;
     sessionStorage.removeItem("isDemoLoggedIn");
+    document.dispatchEvent(new Event("demo-session-change"));
 
     loginButton.setAttribute("aria-label", "로그인");
     loginButton.classList.remove("is_logged_in");
@@ -160,3 +162,4 @@ signupPassword.addEventListener("input", () => {
 signupPasswordConfirm.addEventListener("input", () => {
     validateSignupPassword();
 })
+

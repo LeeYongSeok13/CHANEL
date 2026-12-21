@@ -41,6 +41,15 @@
 
     </header>
 
+    <dialog id="shop-panel" aria-labelledby="shop-title">
+      <div class="shop-panel-heading">
+        <h2 id="shop-title"></h2>
+        <form method="dialog"><button aria-label="닫기">닫기</button></form>
+      </div>
+      <ul id="shop-items"></ul>
+      <p id="shop-summary" role="status"></p>
+    </dialog>
+
     <!-- 헤더와 독립적으로 떠 있는 검색 패널 -->
     <section id="search_panel" class="search_panel" aria-hidden="true" inert>
       <div class="search_panel_header">
@@ -55,14 +64,14 @@
             id="site_search"
             type="search"
             name="q"
-            placeholder="제품명 또는 카테고리를 검색하세요"
+            placeholder="상품명을 입력하세요"
             autocomplete="off"
           />
           <button type="submit" class="search_submit">검색 <span aria-hidden="true">→</span></button>
         </div>
       </form>
 
-      <p class="search_panel_hint">예: 가방, 향수, 스킨케어</p>
+      <p class="search_panel_hint">예: 링, 블루종, 슬링백</p>
     </section>
 
     <!-- 로그인 / 회원가입 패널 -->

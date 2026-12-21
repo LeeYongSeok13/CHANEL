@@ -1,0 +1,80 @@
+.product-detail {
+    max-width: 1280px;
+    margin: auto;
+    padding: 32px clamp(16px, 5vw, 72px) 80px;
+}
+
+.detail-back {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #605950;
+    font-size: 14px;
+}
+
+.detail-layout:not([hidden]) {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(32px, 6vw, 88px);
+}
+
+.detail-gallery { flex: 1.3; min-width: 0; }
+.detail-info { flex: 1; min-width: 0; padding-top: clamp(16px, 5vw, 80px); }
+
+#detail-photo:not([hidden]), #detail-photo-missing:not([hidden]) {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1.1;
+    object-fit: contain;
+    background: #f6f3ef;
+    border-radius: 24px;
+}
+
+#detail-photo-missing:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #605950;
+}
+
+#detail-thumbnails:not([hidden]), .detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+#detail-thumbnails button {
+    width: 64px;
+    height: 76px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f6f3ef;
+    border: 1px solid transparent;
+}
+#detail-thumbnails img { width: 100%; height: 100%; object-fit: contain; }
+#detail-thumbnails [aria-pressed="true"] { border-color: #322c25; }
+#detail-name { font-size: clamp(30px, 4vw, 54px); line-height: 1.15; letter-spacing: -.045em; overflow-wrap: anywhere; }
+#detail-price { margin-top: 18px; font-size: 20px; }
+#detail-description { margin: 32px 0; line-height: 1.75; white-space: pre-line; color: #575149; }
+.detail-actions { padding-top: 24px; border-top: 1px solid #e6e0da; }
+.detail-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 22px;
+    border: 1px solid #dcd5cd;
+    background: #fff;
+    color: #26211c;
+    border-radius: 24px;
+    font: inherit;
+}
+.detail-actions [data-shop-action="cart"] { flex: 1; background: #28231e; color: white; border-color: #28231e; }
+.detail-actions [aria-pressed="true"] { background: #eee4d9; border-color: #796653; }
+.shop-feedback { margin-top: 12px; font-size: 14px; }
+
+@media (max-width: 768px) {
+    .detail-layout:not([hidden]) { flex-direction: column; gap: 20px; }
+    .detail-gallery, .detail-info { width: 100%; padding: 0; }
+}

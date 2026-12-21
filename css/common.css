@@ -2,6 +2,27 @@ html {
   scrollbar-gutter: stable;
 }
 
+#shop-panel {
+  width: min(440px, calc(100% - 32px));
+  max-height: 80vh;
+  margin: auto;
+  padding: 24px;
+  border: 0;
+  border-radius: 20px;
+  color: #28231e;
+}
+#shop-panel::backdrop { background: rgb(24 21 18 / 35%); }
+.shop-panel-heading, #shop-items li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+#shop-items li { border-top: 1px solid #e5dfd9; padding: 12px 0; }
+#shop-items a { flex: 1; }
+#shop-panel button { padding: 8px 12px; background: #f5f1ec; border: 0; border-radius: 16px; color: inherit; }
+#shop-items, #shop-summary:not(:empty) { margin-top: 18px; }
+
 .visually_hidden {
   position: absolute;
   width: 1px;

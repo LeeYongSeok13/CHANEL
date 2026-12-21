@@ -1,3 +1,6 @@
+const productParams = new URLSearchParams(location.search);
+const productQuery = (productParams.get("q") || "").trim();
+
 function renderCategoryNavigation() {
     const panel = document.querySelector(".category-panel");
     const links = document.getElementById("category-links");
@@ -6,7 +9,7 @@ function renderCategoryNavigation() {
         toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
     });
     const title = document.querySelector(".products-toolbar h1");
-    const params = new URLSearchParams(location.search);
+    const params = productParams;
 
     function markCurrent(link, label) {
         const target = new URL(link.href).searchParams;
@@ -15,8 +18,10 @@ function renderCategoryNavigation() {
         );
         if (matches) {
             link.setAttribute("aria-current", "page");
-            title.textContent = label;
-            document.title = label;
+            if (!productQuery) {
+                title.textContent = label;
+                document.title = label;
+            }
         }
         return matches;
     }
@@ -73,6 +78,11 @@ if (document.getElementById("main_navigation")) {
 
 async function renderProducts() {
     const productList = document.getElementById("product-list");
+    if (productQuery) {
+        const title = `“${productQuery}” 검색 결과`;
+        document.querySelector(".products-toolbar h1").textContent = title;
+        document.title = title;
+    }
 
     try {
         const response = await fetch("../data/product.json");
@@ -82,12 +92,16 @@ async function renderProducts() {
         }
 
         const products = await response.json();
-        const params = new URLSearchParams(window.location.search);
+        const params = productParams;
         const group = params.get("group");
         const category = params.get("category");
         const subcategory = params.get("subcategory");
 
+        const query = productQuery.normalize().toLowerCase();
         const visibleProducts = products.filter((product) => {
+            if (query && !product.name.normalize().toLowerCase().includes(query)) {
+                return false;
+            }
             if (group && product.group !== group) {
                 return false;
             }
@@ -106,6 +120,14 @@ async function renderProducts() {
         })
 
         const sortSelect = document.getElementById("product-sort");
+        if (!visibleProducts.length) {
+            const message = document.createElement("li");
+            message.className = "products-empty";
+            message.textContent = productQuery ? "검색한 상품이 없습니다." : "상품이 없습니다.";
+            productList.replaceChildren(message);
+            sortSelect.disabled = true;
+            return;
+        }
 
         function displayProducts() {
             const sortedProducts = [...visibleProducts];
@@ -171,10 +193,14 @@ async function renderProducts() {
                 const bag = createAction(
                     "product-bag", "장바구니에 담기", "shopping-bag.svg"
                 );
+                favorite.dataset.shopAction = "favorite";
+                bag.dataset.shopAction = "cart";
+                favorite.dataset.productId = bag.dataset.productId = product.id;
 
                 item.append(link, favorite, bag);
                 productList.append(item);
             }
+            window.demoShop.refresh();
         }
 
         displayProducts();
