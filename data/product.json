@@ -1339,6 +1339,7 @@
     {
         "id": "cateye(sunglass)-001",
         "category": "eyewear",
+        "eyewearType": "sunglasses",
         "subcategory": "cateye",
         "name": "캣아이(선글라스)-001",
         "description": "프레임: 아세테이트, 메탈 및 토터스\n 렌즈: 브라운",
@@ -1357,6 +1358,7 @@
     {
         "id": "cateye(sunglass)-002",
         "category": "eyewear",
+        "eyewearType": "sunglasses",
         "subcategory": "cateye",
         "name": "캣아이(선글라스)-002",
         "description": "프레임: 아세테이트 및 블랙, 렌즈\n 다크 그레이",
@@ -1375,6 +1377,7 @@
     {
         "id": "cateye(sunglass)-003",
         "category": "eyewear",
+        "eyewearType": "sunglasses",
         "subcategory": "cateye",
         "name": "캣아이(선글라스)-003",
         "description": "프레임: Acetate & Stone 및 토터스\n 렌즈: 라이트 옐로우",
@@ -1393,6 +1396,7 @@
     {
         "id": "square(sunglass)-001",
         "category": "eyewear",
+        "eyewearType": "sunglasses",
         "subcategory": "square",
         "name": "스퀘어(선글라스)-001",
         "description": "프레임: 아세테이트 및 블랙\n 렌즈: 다크 그레이",
@@ -1411,6 +1415,7 @@
     {   
         "id": "square(sunglass)-002",
         "category": "eyewear",
+        "eyewearType": "sunglasses",
         "subcategory": "square",
         "name": "스퀘어(선글라스)-002",
         "description": "프레임: 아세테이트, 나이론 및 블랙\n 렌즈: 다크 그레이",
@@ -1429,6 +1434,7 @@
     {
         "id": "square(sunglass)-003",
         "category": "eyewear",
+        "eyewearType": "sunglasses",
         "subcategory": "square",
         "name": "스퀘어(선글라스)-003",
         "description": "프레임: 나일론 및 블랙\n 렌즈: 다크 그레이",
@@ -1447,6 +1453,7 @@
     {
         "id": "cateye(optical)-001",
         "category": "eyewear",
+        "eyewearType": "optical",
         "subcategory": "cateye",
         "name": "캣아이(안경)-001",
         "description": "프레임: 아세테이트, 나이론 및 다크 토터스\n 렌즈: 투명",
@@ -1465,6 +1472,7 @@
     {
         "id": "cateye(optical)-002",
         "category": "eyewear",
+        "eyewearType": "optical",
         "subcategory": "cateye",
         "name": "캣아이(안경)-002",
         "description": "프레임: 아세테이트 및 블랙\n 렌즈: 투명",
@@ -1483,6 +1491,7 @@
     {
         "id": "cateye(optical)-003",
         "category": "eyewear",
+        "eyewearType": "optical",
         "subcategory": "cateye",
         "name": "캣아이(안경)-003",
         "description": "프레임: 아세테이트, 나이론 및 블랙\n 렌즈: 투명",
@@ -1501,6 +1510,7 @@
     {
         "id": "square(optical)-001",
         "category": "eyewear",
+        "eyewearType": "optical",
         "subcategory": "square",
         "name": "스퀘어(안경)-001",
         "description": "프레임: 메탈 및 실버\n 렌즈: 투명",
@@ -1519,6 +1529,7 @@
     {
         "id": "square(optical)-002",
         "category": "eyewear",
+        "eyewearType": "optical",
         "subcategory": "square",
         "name": "스퀘어(안경)-002",
         "description": "프레임: 아세테이트, 나이론 및 블랙\n 렌즈: 투명",
@@ -1537,6 +1548,7 @@
     {
         "id": "square(optical)-003",
         "category": "eyewear",
+        "eyewearType": "optical",
         "subcategory": "square",
         "name": "스퀘어(안경)-003",
         "description": "프레임: 아세테이트 및 블랙\n 렌즈: 투명",

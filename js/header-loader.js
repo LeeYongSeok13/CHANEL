@@ -24,6 +24,7 @@ async function loadHeader() {
     });
 
     headerPlaceholder.replaceWith(template.content);
+    document.dispatchEvent(new Event("site-header-ready"));
 
     await loadScript(new URL("js/navigation.js", headerBaseUrl));
     await loadScript(new URL("js/header-search.js", headerBaseUrl));

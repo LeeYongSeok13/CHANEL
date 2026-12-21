@@ -23,21 +23,28 @@
 
   <!-- Main Content -->
   <main class="products-page">
-    <div class="products-toolbar">
-      <h1>전체 상품</h1>
+    <nav class="category-panel" aria-label="상품 카테고리" hidden>
+      <h2>카테고리</h2>
+      <button class="category-toggle" type="button" aria-expanded="false" aria-controls="category-links">카테고리 선택</button>
+      <div id="category-links"></div>
+    </nav>
+    <div class="products-content">
+      <div class="products-toolbar">
+        <h1>전체 상품</h1>
 
-      <div class="products-sort">
-        <label for="product-sort">정렬 기준</label>
-        <select id="product-sort">
-          <option value="default">기본 정렬</option>
-          <option value="price-asc">가격 낮은 순</option>
-          <option value="price-desc">가격 높은 순</option>
-          <option value="name">이름순</option>
-        </select>
+        <div class="products-sort">
+          <label for="product-sort">정렬 기준</label>
+          <select id="product-sort">
+            <option value="default">기본 정렬</option>
+            <option value="price-asc">가격 낮은 순</option>
+            <option value="price-desc">가격 높은 순</option>
+            <option value="name">이름순</option>
+          </select>
+        </div>
       </div>
-    </div>
 
-    <ul id="product-list" class="product-list"></ul>
+      <ul id="product-list" class="product-list"></ul>
+    </div>
   </main>
   
 

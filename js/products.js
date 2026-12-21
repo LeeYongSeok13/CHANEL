@@ -1,3 +1,76 @@
+function renderCategoryNavigation() {
+    const panel = document.querySelector(".category-panel");
+    const links = document.getElementById("category-links");
+    const toggle = panel.querySelector(".category-toggle");
+    toggle.addEventListener("click", () => {
+        toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
+    });
+    const title = document.querySelector(".products-toolbar h1");
+    const params = new URLSearchParams(location.search);
+
+    function markCurrent(link, label) {
+        const target = new URL(link.href).searchParams;
+        const matches = ["group", "category", "subcategory"].every(
+            key => target.get(key) === params.get(key)
+        );
+        if (matches) {
+            link.setAttribute("aria-current", "page");
+            title.textContent = label;
+            document.title = label;
+        }
+        return matches;
+    }
+
+    const items = Array.from(document.querySelectorAll("#main_navigation .nav_item"));
+    const category = params.get("category");
+    const groupName = params.get("group");
+    const activeItem = items.find(item => {
+        const parent = new URL(item.querySelector(":scope > a").href).searchParams;
+        if (groupName) return parent.get("group") === groupName;
+        return category && Array.from(item.querySelectorAll("a")).some(
+            link => new URL(link.href).searchParams.get("category") === category
+        );
+    });
+
+    if (activeItem) {
+        const parent = activeItem.querySelector(":scope > a");
+        panel.querySelector("h2").textContent = parent.textContent;
+        toggle.textContent = parent.textContent + " 카테고리 선택";
+        const overview = parent.cloneNode(true);
+        overview.textContent += " 전체";
+        markCurrent(overview, parent.textContent);
+        links.append(overview);
+        for (const group of activeItem.querySelectorAll(".submenu_group")) {
+            const section = document.createElement("section");
+            const label = group.querySelector("h2").textContent.trim();
+            const heading = document.createElement("h3");
+            heading.textContent = label;
+            section.append(heading);
+            for (const source of group.querySelectorAll("li a")) {
+                if (source.href === parent.href) continue;
+                const link = source.cloneNode(true);
+                const isOverview = link.textContent.trim() === "전체 보기";
+                if (isOverview) link.textContent = label + " 전체";
+                const pageTitle = isOverview ? label : label + " · " + link.textContent;
+                markCurrent(link, pageTitle);
+                section.append(link);
+            }
+            links.append(section);
+        }
+    } else {
+        for (const item of items) {
+            links.append(item.querySelector(":scope > a").cloneNode(true));
+        }
+    }
+    panel.hidden = false;
+}
+
+if (document.getElementById("main_navigation")) {
+    renderCategoryNavigation();
+} else {
+    document.addEventListener("site-header-ready", renderCategoryNavigation, { once: true });
+}
+
 async function renderProducts() {
     const productList = document.getElementById("product-list");
 
@@ -23,11 +96,13 @@ async function renderProducts() {
                 return false;
             }
     
-            if (subcategory && product.subcategory !== subcategory) {
-                return false;
+            if (!subcategory) return true;
+            const shape = product.subcategory.toLowerCase();
+            if (product.eyewearType) {
+                return [shape, product.eyewearType, product.eyewearType + "-" + shape]
+                    .includes(subcategory.toLowerCase());
             }
-
-            return true;
+            return shape === subcategory.toLowerCase();
         })
 
         const sortSelect = document.getElementById("product-sort");
@@ -71,7 +146,33 @@ async function renderProducts() {
                 link.className = "product-link";
 
                 link.append(image, name, price);
-                item.append(link);
+
+                function createAction(className, label, iconFile) {
+                    const button = document.createElement("button");
+                    button.type = "button";
+                    button.className = `product-action ${className}`;
+                    button.setAttribute("aria-label", `${product.name} ${label}`);
+
+                    const icon = document.createElement("img");
+                    icon.src = `../images/icons/${iconFile}`;
+                    icon.alt = "";
+                    icon.width = 20;
+                    icon.height = 20;
+
+                    button.append(icon);
+                    return button;
+                }
+
+                const favorite = createAction(
+                    "product-favorite", "즐겨찾기", "heart.svg"
+                );
+                favorite.setAttribute("aria-pressed", "false");
+
+                const bag = createAction(
+                    "product-bag", "장바구니에 담기", "shopping-bag.svg"
+                );
+
+                item.append(link, favorite, bag);
                 productList.append(item);
             }
         }
