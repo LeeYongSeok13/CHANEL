@@ -153,9 +153,16 @@ async function renderProducts() {
                 item.className = "product-card";
 
                 const firstImage = product.images[0];
-                const image = document.createElement("img");
-                image.src = firstImage.src.replace("./images/", "../images/");
-                image.alt = firstImage.alt;
+                const photo = document.createElement("span");
+                photo.className = "product-photo";
+                photo.textContent = "이미지 준비 중";
+                if (firstImage) {
+                    const image = document.createElement("img");
+                    image.alt = firstImage.alt;
+                    image.addEventListener("error", () => { photo.textContent = "이미지 준비 중"; });
+                    image.src = firstImage.src.replace("./images/", "../images/");
+                    photo.replaceChildren(image);
+                }
 
                 const name =document.createElement("h2");
                 name.textContent = product.name;
@@ -167,7 +174,7 @@ async function renderProducts() {
                 link.href = `./product-detail.html?id=${encodeURIComponent(product.id)}`;
                 link.className = "product-link";
 
-                link.append(image, name, price);
+                link.append(photo, name, price);
 
                 function createAction(className, label, iconFile) {
                     const button = document.createElement("button");

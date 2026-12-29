@@ -1,3 +1,10 @@
+.footer_auth {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+}
+
 #footer {
     background: var(--bg-dark);
     color: var(--text-light);

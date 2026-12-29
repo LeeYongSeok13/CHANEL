@@ -373,14 +373,13 @@
 
 @media (max-width: 480px) {
   :root {
-    --header-height: 104px;
+    --header-height: 64px;
   }
 
   .header_inner {
-    padding: 0 16px;
-    flex-direction: column;
-    justify-content: center;
-    gap: 12px;
+    padding-inline: clamp(8px, 3vw, 14px);
+    justify-content: flex-start;
+    gap: 4px;
   }
 
   .logo {
@@ -393,11 +392,22 @@
   .header_util {
     position: static;
     transform: none;
-    gap: 12px;
+    margin-inline-start: auto;
+    gap: 0;
+  }
+
+  .header_util .util_btn {
+    display: grid;
+    place-items: center;
+    width: clamp(32px, 10vw, 44px);
+    height: 44px;
   }
 
   .mobile_nav_toggle {
-    left: 16px;
+    position: static;
+    transform: none;
+    width: 32px;
+    height: 44px;
   }
 
 }

@@ -47,7 +47,12 @@ async function renderProductDetail() {
             photo.alt = product.images[index].alt;
             buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
         }
-        selectImage(0);
+        if (buttons.length) {
+            selectImage(0);
+        } else {
+            photo.hidden = true;
+            missing.hidden = false;
+        }
         thumbnails.hidden = buttons.length < 2;
         document.querySelectorAll("[data-shop-action]").forEach(button => button.dataset.productId = id);
         window.demoShop.refresh();

@@ -882,20 +882,7 @@
         "name": "펌프스-002",
         "price": 4875000,
         "description": "라인스톤을 전체적으로 세팅해 하우스의 상징적인 슬링백을 새롭게 풀어낸 투톤 펌프스.",
-        "images": [
-            {
-                "src": "./images/fashion/pumps-002(1).webp",
-                "alt": "펌프스-002 이미지"
-            },
-            {
-                "src": "./images/fashion/pumps-002(2).webp",
-                "alt": "펌프스-002 이미지"
-            },
-            {
-                "src": "./images/fashion/pumps-002(3).webp",
-                "alt": "펌프스-002 이미지"
-            }
-        ]
+        "images": []
     },
     {
         "id": "pumps-003",
@@ -905,20 +892,7 @@
         "name": "펌프스-003",
         "price": 4875000,
         "description": "라인스톤을 전체적으로 세팅해 하우스의 상징적인 슬링백을 새롭게 풀어낸 투톤 펌프스.",
-        "images": [
-            {
-                "src": "./images/fashion/pumps-003(1).webp",
-                "alt": "펌프스-003 이미지"
-            },
-            {
-                "src": "./images/fashion/pumps-003(2).webp",
-                "alt": "펌프스-003 이미지"
-            },
-            {
-                "src": "./images/fashion/pumps-003(3).webp",
-                "alt": "펌프스-003 이미지"
-            }
-        ]
+        "images": []
     },
     {
         "id": "ring-001",

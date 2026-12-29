@@ -50,4 +50,4 @@ function loadScript(src) {
   });
 }
 
-loadHeader();
+const headerReady = loadHeader();

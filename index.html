@@ -50,7 +50,7 @@
     <main id="main_wrap">
       <!-- 메인 페이지 내용 -->
       <!-- 슬라이드 섹션 -->
-      <section class="slider">
+      <section class="slider" aria-label="추천 컬렉션">
         <div class="slider_track">
           <div class="slide is_active">
             <img src="./images/Slider1.avif" alt="슬라이드 이미지 1" />
@@ -114,6 +114,11 @@
               <a href="./pages/product.html?category=skincare" class="slide_btn">스킨케어 보기</a>
             </div>
           </div>
+        </div>
+        <div class="slider_controls">
+          <button type="button" class="slider_prev" aria-label="이전 컬렉션">←</button>
+          <span class="slider_position" aria-live="off"></span>
+          <button type="button" class="slider_next" aria-label="다음 컬렉션">→</button>
         </div>
       </section>
       

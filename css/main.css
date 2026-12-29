@@ -96,6 +96,32 @@ html.intro_seen #intro {
   display: grid;
 }
 
+.slider_controls {
+  position: absolute;
+  z-index: 2;
+  right: 16px;
+  bottom: 8px;
+  display: flex;
+  align-items: center;
+  background: rgb(0 0 0 / 75%);
+  color: white;
+  font: 14px Arial, sans-serif;
+}
+
+.slider_controls button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+}
+
+.slider_controls button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -4px;
+}
+
 .slider_track > .slide {
   grid-area: 1 / 1;
   min-width: 0;

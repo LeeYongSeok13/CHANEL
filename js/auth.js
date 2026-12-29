@@ -67,16 +67,25 @@ function closeAuthPanel() {
   authPanel.classList.add("is_closing");
 }
 
-function setAuthOpen(open) {
+let authTrigger = loginButton;
+
+function syncAuthButton() {
+    const loggedIn = window.demoShop.signedIn();
+    loginButton.setAttribute("aria-label", loggedIn ? "데모 계정" : "로그인");
+    loginButton.classList.toggle("is_logged_in", loggedIn);
+}
+
+function setAuthOpen(open, trigger = loginButton) {
     if(open) {
         if(authPanel.open) return;
 
         setSearchOpen(false);
-
+        authTrigger = trigger;
+        syncAuthButton();
         authPanel.showModal();
         loginButton.setAttribute("aria-expanded", "true");
 
-        setAuthView(isDemoLoggedIn ? "account" : "login");
+        setAuthView(window.demoShop.signedIn() ? "account" : "login");
     } else {
         closeAuthPanel();
     }
@@ -93,38 +102,35 @@ authCloseButton.addEventListener("click", () => {
 authPanel.addEventListener("close", () => {
     authPanel.classList.remove("is_closing");
     loginButton.setAttribute("aria-expanded", "false");
-    loginButton.focus();
+    authTrigger.focus();
 });
 
 loginForm.addEventListener("submit", (event) => {
     event.preventDefault();
-})
+    loginForm.reset();
+    window.alert("이 사이트는 데모입니다. ‘데모 로그인’을 눌러 쇼핑 기능을 체험해 주세요.");
+    demoLoginButton.focus();
+});
 
-let isDemoLoggedIn = sessionStorage.getItem("isDemoLoggedIn") === "true";
-
-if (isDemoLoggedIn) {
-    loginButton.setAttribute("aria-label", "데모 계정");
-    loginButton.classList.add("is_logged_in");
-}
+document.addEventListener("demo-session-change", syncAuthButton);
+window.addEventListener("pageshow", event => {
+    syncAuthButton();
+    if (event.persisted && authPanel.open) {
+        setAuthView(window.demoShop.signedIn() ? "account" : "login");
+    }
+});
+syncAuthButton();
 
 demoLoginButton.addEventListener("click", () => {
-    isDemoLoggedIn = true;
     sessionStorage.setItem("isDemoLoggedIn", "true");
     document.dispatchEvent(new Event("demo-session-change"));
-
-    loginButton.setAttribute("aria-label", "데모 계정");
-    loginButton.classList.add("is_logged_in");
 
     setAuthOpen(false);
 });
 
 logoutButton.addEventListener("click", () => {
-    isDemoLoggedIn = false;
     sessionStorage.removeItem("isDemoLoggedIn");
     document.dispatchEvent(new Event("demo-session-change"));
-
-    loginButton.setAttribute("aria-label", "로그인");
-    loginButton.classList.remove("is_logged_in");
 
     setAuthOpen(false);
 });

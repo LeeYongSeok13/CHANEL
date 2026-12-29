@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>즐겨찾기 | CHANEL</title>
+  <link rel="icon" href="../images/favicon.png">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link rel="stylesheet" href="../css/saved-shop.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+</head>
+<body>
+  <div id="site-header-placeholder"></div>
+  <main class="saved-page" data-view="favorite">
+    <header class="saved-hero">
+      <div class="saved-wrap">
+        <a href="product.html">← 전체 상품</a>
+        <h1>즐겨찾기</h1>
+      </div>
+    </header>
+    <div class="saved-wrap">
+      <nav class="saved-tabs" aria-label="나의 쇼핑">
+        <a href="favorites.html" class="favorite_btn" aria-current="page">즐겨찾기</a>
+        <a href="cart.html" class="cart_btn">장바구니</a>
+      </nav>
+      <p class="shop-feedback" role="status"></p>
+      <section id="saved-state" class="saved-state">
+        <h2>상품을 불러오는 중입니다.</h2>
+        <a class="saved-primary" href="product.html" hidden>상품 둘러보기</a>
+      </section>
+      <div class="saved-content" hidden>
+        <section>
+          <h2 class="saved-count" tabindex="-1"></h2>
+          <ul class="saved-list"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer-placeholder"></div>
+  <script src="../js/demo-shop.js"></script>
+  <script src="../js/header-loader.js"></script>
+  <script src="../js/footer-loader.js"></script>
+  <script src="../js/saved-shop.js"></script>
+</body>
+</html>

@@ -30,25 +30,16 @@
           >
             <i class="fa-regular fa-user" aria-hidden="true"></i>
           </button>
-          <button class="util_btn favorite_btn" aria-label="즐겨찾기">
+          <a href="./pages/favorites.html" class="util_btn favorite_btn" aria-label="즐겨찾기">
             <i class="fa-regular fa-heart"></i>
-          </button>
-          <button class="util_btn cart_btn" aria-label="장바구니">
+          </a>
+          <a href="./pages/cart.html" class="util_btn cart_btn" aria-label="장바구니">
             <i class="fa-solid fa-bag-shopping"></i>
-          </button>
+          </a>
         </div>
       </div>
 
     </header>
-
-    <dialog id="shop-panel" aria-labelledby="shop-title">
-      <div class="shop-panel-heading">
-        <h2 id="shop-title"></h2>
-        <form method="dialog"><button aria-label="닫기">닫기</button></form>
-      </div>
-      <ul id="shop-items"></ul>
-      <p id="shop-summary" role="status"></p>
-    </dialog>
 
     <!-- 헤더와 독립적으로 떠 있는 검색 패널 -->
     <section id="search_panel" class="search_panel" aria-hidden="true" inert>
@@ -119,10 +110,6 @@
               required
               />
           </div>
-
-          <button type="button" class="auth_forgot">
-            비밀번호를 잊으셨나요?
-          </button>
 
           <button type="submit" class="auth_submit">
             로그인
